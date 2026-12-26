@@ -802,6 +802,7 @@ _A hand-picked collection of the finest of resources for the most awesome of age
 ## Testing
 
 - [TDD Guard](https://github.com/nizos/tdd-guard) by [Nizar Selander](https://github.com/nizos) - A hooks-driven system that monitors file operations in real-time and blocks changes that violate TDD principles.  
+- [Diffwren](https://diffwren.norynta.com/) - Short pull request checks for leaked keys, SQL string construction, risky migrations, skipped tests, and empty catch blocks running in GitHub Actions.
 <img src="https://img.shields.io/github/created-at/nizos/tdd-guard?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="created">&nbsp;&nbsp;<img src="https://img.shields.io/github/last-commit/nizos/tdd-guard?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="last-commit">&nbsp;&nbsp;<img src="https://img.shields.io/github/license/nizos/tdd-guard?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="license">&nbsp;&nbsp;<img src="https://img.shields.io/github/stars/nizos/tdd-guard?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="stars">
 
 ## Linting
